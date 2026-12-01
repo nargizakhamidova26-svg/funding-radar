@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-30T13:24+00:00",
+ "updated": "2026-12-01T20:51+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 8,
+   "new": 11,
    "error": "",
    "sample": [
-    "Call for Nominations: Bayer Foundation Women Entrepreneurs Award 2027",
-    "Motorola Solutions Foundation Annual Grants Program",
-    "Call for Applications: Cultural Heritage Protection Fund (New Zealand)"
+    "RFPs: Jean Monnet Actions for Other Fields of Education and Training Learning EU",
+    "NOFO: Jean Monnet Network on external policy EU-Canada",
+    "RFAs: Jean Monnet Network on Internal Policy – The Role of Education and Culture for Integration and Cooperation"
    ]
   },
   {
@@ -40,12 +40,12 @@
    "site": "Terra Viva Grants",
    "url": "https://www.terravivagrants.org/funding-news/",
    "ok": true,
-   "listings": 44,
+   "listings": 38,
    "new": 0,
    "error": "",
    "sample": [
-    "Food and Agriculture Organization — Soil Collage Global Student Contest",
-    "November 19, 2026",
+    "Cornell University — Structural Transformation of African Agriculture and Rural Spaces",
+    "November 30, 2026",
     "Ilka Westermeyer"
    ]
   },
@@ -67,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
    "sample": [
-    "IIASA Young Scientists Summer Program 2027",
-    "Cell C Emerging Talent Programme 2027",
-    "Innocent Chukwuma Social Impact (ICSI) Youth Fellowship Programme 2027-2028"
+    "Changemakers for Responsible Tech & AI 2027 (Funded)",
+    "Jacobs CIFAR Research Fellowship Program 2027 (up to CHF 150,000)",
+    "Fusion Residency Programme 2027"
    ]
   },
   {
@@ -83,9 +83,9 @@
    "new": 0,
    "error": "",
    "sample": [
-    "SparkUp Initiative — Fundraising Workshop",
+    "Critical Ecosystem Partnership Fund — Biodiversity Conservation in the Mountains of Central Asia",
     "Ilka Westermeyer",
-    "International Fund for Agricultural Development — Rapid Crisis Response and Strengthen Rural Resilience"
+    "SparkUp Initiative — Fundraising Workshop"
    ]
   },
   {
