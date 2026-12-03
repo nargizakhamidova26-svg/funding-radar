@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-01T20:51+00:00",
+ "updated": "2026-12-03T02:02+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 11,
+   "new": 2,
    "error": "",
    "sample": [
-    "RFPs: Jean Monnet Actions for Other Fields of Education and Training Learning EU",
-    "NOFO: Jean Monnet Network on external policy EU-Canada",
-    "RFAs: Jean Monnet Network on Internal Policy – The Role of Education and Culture for Integration and Cooperation"
+    "Apply Now: Evaluation Fellowship Program (US)",
+    "Open Call: Gambling Harms Research and Innovation Partnerships: Phase Two (United Kingdom)",
+    "Bhumi Fellowship for Education Change Leaders (India)"
    ]
   },
   {
@@ -67,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "sample": [
-    "Changemakers for Responsible Tech & AI 2027 (Funded)",
-    "Jacobs CIFAR Research Fellowship Program 2027 (up to CHF 150,000)",
-    "Fusion Residency Programme 2027"
+    "Ilu Jane from Nigeria is OD Young Person of the Month – December 2026",
+    "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
+    "Royal Society Africa Prize 2027 (£15,000 grant)"
    ]
   },
   {
@@ -211,7 +211,7 @@
    "site": "EU Funding & Tenders",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
    "ok": true,
-   "listings": 26,
+   "listings": 25,
    "new": 0,
    "error": "",
    "sample": [
