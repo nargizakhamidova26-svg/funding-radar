@@ -1,18 +1,13 @@
 {
- "updated": "2026-12-03T02:02+00:00",
+ "updated": "2026-12-04T04:06+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
-   "ok": true,
-   "listings": 25,
-   "new": 2,
-   "error": "",
-   "sample": [
-    "Apply Now: Evaluation Fellowship Program (US)",
-    "Open Call: Gambling Harms Research and Innovation Partnerships: Phase Two (United Kingdom)",
-    "Bhumi Fellowship for Education Change Leaders (India)"
-   ]
+   "ok": false,
+   "listings": 0,
+   "new": 0,
+   "error": "could not download (403 Client Error: Forbidden for url: https://www2.fundsforngos.org/feed/)"
   },
   {
    "site": "Proposals for NGOs",
@@ -70,9 +65,9 @@
    "new": 0,
    "error": "",
    "sample": [
-    "Ilu Jane from Nigeria is OD Young Person of the Month – December 2026",
-    "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
-    "Royal Society Africa Prize 2027 (£15,000 grant)"
+    "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
+    "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
+    "How to Improve Your Appearance and Present Yourself With More Confidence"
    ]
   },
   {
@@ -164,8 +159,8 @@
    "error": "",
    "sample": [
     "Democracy Fund",
-    "Engaging Male Leaders for Gender-Inclusive Governance in Sierra Leone",
-    "Nigerian Youth-Led ARTvocacy Wins 2026 Intercultural Achievement Award"
+    "Young Egyptians Propose More Than 85 Climate Action Initiatives for a Sustainable Future",
+    "Engaging Male Leaders for Gender-Inclusive Governance in Sierra Leone"
    ]
   },
   {
@@ -216,8 +211,8 @@
    "error": "",
    "sample": [
     "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027 (EuropeAid/187607/DD/ACT/UZ)",
-    "Capacity Building in Higher Education: Asia (ERASMUS-EDU-2027-CBHE-REGION-5a)",
-    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)"
+    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)",
+    "Capacity Building in Higher Education: Asia (ERASMUS-EDU-2027-CBHE-REGION-5a)"
    ]
   },
   {
@@ -237,10 +232,12 @@
    "site": "Grants.gov (incl. US Embassy calls)",
    "url": "https://www.grants.gov/",
    "ok": true,
-   "listings": 0,
-   "new": 0,
-   "error": "no links found: page may need js: true, a link_pattern or item_selector",
-   "sample": []
+   "listings": 1,
+   "new": 1,
+   "error": "",
+   "sample": [
+    "Port of Colombo Digitalization Project"
+   ]
   },
   {
    "site": "Norad Calls (Norway)",
