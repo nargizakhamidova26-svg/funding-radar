@@ -1,25 +1,30 @@
 {
- "updated": "2026-12-04T04:06+00:00",
+ "updated": "2026-12-05T11:50+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
-   "ok": false,
-   "listings": 0,
-   "new": 0,
-   "error": "could not download (403 Client Error: Forbidden for url: https://www2.fundsforngos.org/feed/)"
+   "ok": true,
+   "listings": 25,
+   "new": 4,
+   "error": "",
+   "sample": [
+    "IJ4EU Grants for Cross-Border Investigative Journalism in Europe",
+    "Call for Proposals: Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Building under SIARP 2.",
+    "Call for Proposals: Science Communication Professional Grants"
+   ]
   },
   {
    "site": "Proposals for NGOs",
    "url": "https://www.proposalsforngos.com/",
    "ok": true,
-   "listings": 26,
+   "listings": 25,
    "new": 0,
    "error": "",
    "sample": [
-    "Top 5 Tips for Proposal on Refugee Issue",
-    "Urika Basnet",
-    "5 Tips for Applying for Grants to Combat AIDS and HIV"
+    "5 Tips for Applying for Grants to Combat AIDS and HIV",
+    "Proposals forNGOs",
+    "International Day of Charity- 5 Quick Fundraising Tips"
    ]
   },
   {
@@ -62,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
    "sample": [
-    "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
-    "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
-    "How to Improve Your Appearance and Present Yourself With More Confidence"
+    "Final Call : Application for the Opportunity Desk Impact Challenge (ODIC) 2026 is Closing Soon!",
+    "Istanbul Photo Awards 2027 ($6,000 prize)",
+    "International Food Policy Research Institute (IFPRI) Research Fellow 2027"
    ]
   },
   {
@@ -206,7 +211,7 @@
    "site": "EU Funding & Tenders",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
    "ok": true,
-   "listings": 25,
+   "listings": 24,
    "new": 0,
    "error": "",
    "sample": [
@@ -233,7 +238,7 @@
    "url": "https://www.grants.gov/",
    "ok": true,
    "listings": 1,
-   "new": 1,
+   "new": 0,
    "error": "",
    "sample": [
     "Port of Colombo Digitalization Project"
