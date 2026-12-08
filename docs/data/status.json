@@ -1,13 +1,18 @@
 {
- "updated": "2026-12-07T13:02+00:00",
+ "updated": "2026-12-08T14:15+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
-   "ok": false,
-   "listings": 0,
-   "new": 0,
-   "error": "could not download (403 Client Error: Forbidden for url: https://www2.fundsforngos.org/feed/)"
+   "ok": true,
+   "listings": 25,
+   "new": 4,
+   "error": "",
+   "sample": [
+    "Applications Invited for CYD Doctoral Fellowship Program",
+    "The Orwell Prize for Exposing Britain’s Social Evils",
+    "Applications Open for Guts UK/Falk Foundation Awards (United Kingdom)"
+   ]
   },
   {
    "site": "Proposals for NGOs",
@@ -65,9 +70,9 @@
    "new": 0,
    "error": "",
    "sample": [
-    "Call for Applications: Claude Ake Visiting Chair 2027 (up to 30,000 SEK)",
-    "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
-    "4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027 ($5,000 prize)"
+    "UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit",
+    "United States Senate Sergeant at Arms Summer Internship 2027 (Paid)",
+    "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)"
    ]
   },
   {
@@ -159,8 +164,8 @@
    "error": "",
    "sample": [
     "Democracy Fund",
-    "Young Egyptians Propose More Than 85 Climate Action Initiatives for a Sustainable Future",
-    "Engaging Male Leaders for Gender-Inclusive Governance in Sierra Leone"
+    "Young Egyptians Propose Climate Action Initiatives for a Sustainable Future",
+    "Tackling digital violence against women in Albania"
    ]
   },
   {
@@ -211,8 +216,8 @@
    "error": "",
    "sample": [
     "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027 (EuropeAid/187607/DD/ACT/UZ)",
-    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)",
-    "Capacity Building in Higher Education: Asia (ERASMUS-EDU-2027-CBHE-REGION-5a)"
+    "Capacity Building in Higher Education: Asia (ERASMUS-EDU-2027-CBHE-REGION-5a)",
+    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)"
    ]
   },
   {
