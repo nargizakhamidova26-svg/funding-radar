@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-08T14:15+00:00",
+ "updated": "2026-12-09T16:23+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 4,
+   "new": 3,
    "error": "",
    "sample": [
-    "Applications Invited for CYD Doctoral Fellowship Program",
-    "The Orwell Prize for Exposing Britain’s Social Evils",
-    "Applications Open for Guts UK/Falk Foundation Awards (United Kingdom)"
+    "Applications Open for NEI Center Core Grant for Vision Research (United States)",
+    "Call for Applications: Care Futurity Fund (United Kingdom)",
+    "CFAs: Feasibility Studies to Inform the Design of Future Clinical Trials (United States)"
    ]
   },
   {
@@ -70,9 +70,9 @@
    "new": 0,
    "error": "",
    "sample": [
-    "UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit",
-    "United States Senate Sergeant at Arms Summer Internship 2027 (Paid)",
-    "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)"
+    "International Monetary Fund Research Analyst Program (RAP) 2027",
+    "Call for Submissions for Young Voices Anthology 2027",
+    "Apply to be a Synapse Youth Facilitator"
    ]
   },
   {
@@ -164,8 +164,8 @@
    "error": "",
    "sample": [
     "Democracy Fund",
-    "Young Egyptians Propose Climate Action Initiatives for a Sustainable Future",
-    "Tackling digital violence against women in Albania"
+    "Women Leaders Establish Platforms for Climate Resilience and Peacebuilding in Nigeria",
+    "Young Egyptians Propose Climate Action Initiatives for a Sustainable Future"
    ]
   },
   {
@@ -216,15 +216,15 @@
    "error": "",
    "sample": [
     "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027 (EuropeAid/187607/DD/ACT/UZ)",
-    "Capacity Building in Higher Education: Asia (ERASMUS-EDU-2027-CBHE-REGION-5a)",
-    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)"
+    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)",
+    "Capacity Building in Higher Education: Asia (ERASMUS-EDU-2027-CBHE-REGION-5a)"
    ]
   },
   {
    "site": "ICMPD Calls for Proposals",
    "url": "https://www.icmpd.org/work-with-us/grants/calls-for-proposals",
    "ok": true,
-   "listings": 19,
+   "listings": 20,
    "new": 0,
    "error": "",
    "sample": [
