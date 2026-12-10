@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-09T16:23+00:00",
+ "updated": "2026-12-10T18:06+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 3,
+   "new": 17,
    "error": "",
    "sample": [
-    "Applications Open for NEI Center Core Grant for Vision Research (United States)",
-    "Call for Applications: Care Futurity Fund (United Kingdom)",
-    "CFAs: Feasibility Studies to Inform the Design of Future Clinical Trials (United States)"
+    "7 Funding Sources for Indigenous-Led Land Rights Projects in Indonesia",
+    "How to Turn Human Rights Day Donations Into Year-Round Support",
+    "Who Funds Pacific Island Communities Seeking Climate Justice?"
    ]
   },
   {
@@ -40,12 +40,12 @@
    "site": "Terra Viva Grants",
    "url": "https://www.terravivagrants.org/funding-news/",
    "ok": true,
-   "listings": 38,
-   "new": 0,
+   "listings": 35,
+   "new": 2,
    "error": "",
    "sample": [
-    "Cornell University — Structural Transformation of African Agriculture and Rural Spaces",
-    "November 30, 2026",
+    "Monaco Ocean Protection Challenge — Ocean Protection",
+    "December 10, 2026",
     "Ilka Westermeyer"
    ]
   },
@@ -67,25 +67,25 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
    "sample": [
-    "International Monetary Fund Research Analyst Program (RAP) 2027",
-    "Call for Submissions for Young Voices Anthology 2027",
-    "Apply to be a Synapse Youth Facilitator"
+    "Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers!",
+    "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+    "CJF Black Journalism Fellowships 2027 (up to $35,000)"
    ]
   },
   {
    "site": "Terra Viva – Eurasia / Central Asia",
    "url": "https://www.terravivagrants.org/tag/eurasia/",
    "ok": true,
-   "listings": 12,
+   "listings": 11,
    "new": 0,
    "error": "",
    "sample": [
-    "Critical Ecosystem Partnership Fund — Biodiversity Conservation in the Mountains of Central Asia",
+    "AI Hub for Sustainable Development — AI Diffusion Pathways for Agriculture Program",
     "Ilka Westermeyer",
-    "SparkUp Initiative — Fundraising Workshop"
+    "Commonwealth Secretariat — Commonwealth Youth Awards 2027"
    ]
   },
   {
@@ -278,10 +278,11 @@
   {
    "site": "SDC Calls for Proposals (Switzerland)",
    "url": "https://www.eda.admin.ch/sdc/en/home/partnerships_tenders/calls-for-proposals.html",
-   "ok": false,
+   "ok": true,
    "listings": 0,
    "new": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.eda.admin.ch/sdc/en/home/partnerships_tenders/calls-for-proposals.html\", waiting until \"networkidle\"\n"
+   "error": "no links found: page may need js: true, a link_pattern or item_selector",
+   "sample": []
   },
   {
    "site": "Darwin Initiative (UK)",
