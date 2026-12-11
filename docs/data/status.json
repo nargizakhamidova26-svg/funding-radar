@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-10T18:06+00:00",
+ "updated": "2026-12-11T19:21+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 17,
+   "new": 6,
    "error": "",
    "sample": [
-    "7 Funding Sources for Indigenous-Led Land Rights Projects in Indonesia",
-    "How to Turn Human Rights Day Donations Into Year-Round Support",
-    "Who Funds Pacific Island Communities Seeking Climate Justice?"
+    "5 Ways to Show Donors Progress on a Human Rights Campaign Before the Law Changes",
+    "6 Costs Human Rights NGOs Often Overlook When Budgeting for Fieldwork",
+    "Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development"
    ]
   },
   {
@@ -41,7 +41,7 @@
    "url": "https://www.terravivagrants.org/funding-news/",
    "ok": true,
    "listings": 35,
-   "new": 2,
+   "new": 0,
    "error": "",
    "sample": [
     "Monaco Ocean Protection Challenge — Ocean Protection",
@@ -67,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "sample": [
-    "Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers!",
-    "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
-    "CJF Black Journalism Fellowships 2027 (up to $35,000)"
+    "International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize)",
+    "United Nations OHCHR Third Youth Human Rights Challenge 2026",
+    "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027"
    ]
   },
   {
@@ -211,7 +211,7 @@
    "site": "EU Funding & Tenders",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
    "ok": true,
-   "listings": 24,
+   "listings": 22,
    "new": 0,
    "error": "",
    "sample": [
