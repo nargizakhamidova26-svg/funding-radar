@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T19:21+00:00",
+ "updated": "2026-12-12T17:57+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 6,
+   "new": 0,
    "error": "",
    "sample": [
     "5 Ways to Show Donors Progress on a Human Rights Campaign Before the Law Changes",
@@ -67,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
    "sample": [
-    "International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize)",
-    "United Nations OHCHR Third Youth Human Rights Challenge 2026",
-    "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027"
+    "L’Oréal Paris Women for Worth Awards 2027",
+    "FCDO Senior Research Fellowships 2027",
+    "Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027"
    ]
   },
   {
