@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:57+00:00",
+ "updated": "2026-12-13T17:19+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
@@ -67,7 +67,7 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "sample": [
     "L’Oréal Paris Women for Worth Awards 2027",
