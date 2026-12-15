@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14T19:00+00:00",
+ "updated": "2026-12-15T22:58+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 4,
+   "new": 2,
    "error": "",
    "sample": [
-    "80+ Must-See High-Impact Grants for Social and Environmental Change – Apply before the Year ends!",
-    "Apply for India Delegation for New Zealand Agri-tech and Agri-innovation Entrepreneurs and Business Leaders",
-    "Nominations Open for MacRobert Award (United Kingdom)"
+    "Request for Applications: Rural Action Fund (United Kingdom)",
+    "CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)",
+    "Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine)"
    ]
   },
   {
@@ -67,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 0,
+   "new": 2,
    "error": "",
    "sample": [
-    "Govern for America Fellowship 2027 (Paid)",
-    "Copper Rose Zambia Youth Leadership Program 2027",
-    "Running Start Fellowship Program 2027 ($2,000 stipend)"
+    "21 Hot Job Opportunities Currently Open – December 15, 2026",
+    "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
+    "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)"
    ]
   },
   {
@@ -211,7 +211,7 @@
    "site": "EU Funding & Tenders",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
    "ok": true,
-   "listings": 22,
+   "listings": 19,
    "new": 0,
    "error": "",
    "sample": [
@@ -248,11 +248,12 @@
    "site": "Norad Calls (Norway)",
    "url": "https://www.norad.no/en/for-partners/guides-and-tools/calls-for-proposals2/",
    "ok": true,
-   "listings": 1,
+   "listings": 2,
    "new": 0,
    "error": "",
    "sample": [
-    "Call for proposals for the Norwegian development programme to reduce plastic pollution and marine litter – Stage 2 (by i"
+    "Call for proposals for the Norwegian development programme to reduce plastic pollution and marine litter – Stage 2 (by i",
+    "Norwegian Programme for Higher Education and Research – NORHED Phase III Deadline: 5/4/2027"
    ]
   },
   {
