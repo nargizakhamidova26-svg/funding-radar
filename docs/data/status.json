@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-16T14:13+00:00",
+ "updated": "2026-12-17T09:35+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 4,
+   "new": 2,
    "error": "",
    "sample": [
-    "Open Call: Realization of Feature Film and Long Animated Film Grant (Netherlands)",
-    "Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK)",
-    "CFAs: Rebecca Scott Rome Residency for Artists in North West England (UK)"
+    "Applications Open for KWI International Fellowships",
+    "Open Call for Thyssen KWI Fellowship Program",
+    "Applications Invited for Thriving Girls Fellowship"
    ]
   },
   {
@@ -19,7 +19,7 @@
    "url": "https://www.proposalsforngos.com/",
    "ok": true,
    "listings": 25,
-   "new": 1,
+   "new": 0,
    "error": "",
    "sample": [
     "5 Tips for Applying for Grants to Combat AIDS and HIV",
@@ -70,9 +70,9 @@
    "new": 0,
    "error": "",
    "sample": [
-    "Richard C. Longworth Media Fellowships 2027 (up to $20,000)",
-    "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
-    "Apply for the Claude Corps 2027 ($85,000 salary)"
+    "Cambridge Amgen Scholars Programme 2027 (Funded)",
+    "Ellen Johnson Sirleaf Center Amujae Initiative Cohort 6",
+    "Sara Blakely Next-Gen Intensive 2027"
    ]
   },
   {
