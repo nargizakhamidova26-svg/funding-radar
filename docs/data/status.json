@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17T09:35+00:00",
+ "updated": "2026-12-18T09:26+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 2,
+   "new": 3,
    "error": "",
    "sample": [
-    "Applications Open for KWI International Fellowships",
-    "Open Call for Thyssen KWI Fellowship Program",
-    "Applications Invited for Thriving Girls Fellowship"
+    "Applications Open for COLOURS Cultural Heritage Pilot Projects",
+    "Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)",
+    "Apply Now: Voice Talent Scholarship Program"
    ]
   },
   {
@@ -70,9 +70,9 @@
    "new": 0,
    "error": "",
    "sample": [
-    "Cambridge Amgen Scholars Programme 2027 (Funded)",
-    "Ellen Johnson Sirleaf Center Amujae Initiative Cohort 6",
-    "Sara Blakely Next-Gen Intensive 2027"
+    "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
+    "WiDS Scholarship and CGAI Fellowship 2027",
+    "UNESCO-UNEVOC Global Awards for Innovation in TVET 2027"
    ]
   },
   {
@@ -211,13 +211,13 @@
    "site": "EU Funding & Tenders",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
    "ok": true,
-   "listings": 18,
+   "listings": 19,
    "new": 0,
    "error": "",
    "sample": [
     "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027 (EuropeAid/187607/DD/ACT/UZ)",
-    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)",
-    "Capacity Building in Higher Education: Asia (ERASMUS-EDU-2027-CBHE-REGION-5a)"
+    "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE (b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN)",
+    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)"
    ]
   },
   {
@@ -259,11 +259,10 @@
   {
    "site": "Sida Calls (Sweden)",
    "url": "https://www.sida.se/en/for-partners/calls-and-announcements",
-   "ok": true,
+   "ok": false,
    "listings": 0,
    "new": 0,
-   "error": "no links found: page may need js: true, a link_pattern or item_selector",
-   "sample": []
+   "error": "could not download (503 Server Error: Service Temporarily Unavailable for url: https://www.sida.se/en/for-partners/calls-and-announcements)"
   },
   {
    "site": "Danida Calls (Denmark)",
