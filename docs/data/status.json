@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T09:26+00:00",
+ "updated": "2026-12-19T09:01+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 3,
+   "new": 0,
    "error": "",
    "sample": [
     "Applications Open for COLOURS Cultural Heritage Pilot Projects",
@@ -259,10 +259,11 @@
   {
    "site": "Sida Calls (Sweden)",
    "url": "https://www.sida.se/en/for-partners/calls-and-announcements",
-   "ok": false,
+   "ok": true,
    "listings": 0,
    "new": 0,
-   "error": "could not download (503 Server Error: Service Temporarily Unavailable for url: https://www.sida.se/en/for-partners/calls-and-announcements)"
+   "error": "no links found: page may need js: true, a link_pattern or item_selector",
+   "sample": []
   },
   {
    "site": "Danida Calls (Denmark)",
