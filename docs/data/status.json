@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19T09:01+00:00",
+ "updated": "2026-12-20T09:13+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 0,
+   "new": 1,
    "error": "",
    "sample": [
+    "20+ Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000",
     "Applications Open for COLOURS Cultural Heritage Pilot Projects",
-    "Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)",
-    "Apply Now: Voice Talent Scholarship Program"
+    "Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)"
    ]
   },
   {
