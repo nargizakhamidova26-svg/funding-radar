@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-20T09:13+00:00",
+ "updated": "2026-12-21T10:27+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 1,
+   "new": 6,
    "error": "",
    "sample": [
-    "20+ Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000",
-    "Applications Open for COLOURS Cultural Heritage Pilot Projects",
-    "Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)"
+    "RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)",
+    "Apply now for Innovation in Transition Labs for Future Living Environments in Sweden",
+    "Open Call: Farmed Animal Welfare Grants and Funding Opportunities"
    ]
   },
   {
@@ -65,15 +65,10 @@
   {
    "site": "Opportunity Desk",
    "url": "https://opportunitydesk.org/feed/",
-   "ok": true,
-   "listings": 10,
+   "ok": false,
+   "listings": 0,
    "new": 0,
-   "error": "",
-   "sample": [
-    "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
-    "WiDS Scholarship and CGAI Fellowship 2027",
-    "UNESCO-UNEVOC Global Awards for Innovation in TVET 2027"
-   ]
+   "error": "could not download (HTTPSConnectionPool(host='opportunitydesk.org', port=443): Read timed out. (read timeout=30))"
   },
   {
    "site": "Terra Viva – Eurasia / Central Asia",
