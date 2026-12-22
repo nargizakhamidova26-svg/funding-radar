@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-21T10:27+00:00",
+ "updated": "2026-12-22T10:04+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 6,
+   "new": 4,
    "error": "",
    "sample": [
-    "RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)",
-    "Apply now for Innovation in Transition Labs for Future Living Environments in Sweden",
-    "Open Call: Farmed Animal Welfare Grants and Funding Opportunities"
+    "Open Call: Grant Assistance for Grass-roots Human Security Projects",
+    "Open Call: Advanced Computing Projects Call A2 and A3 Fast Track (Portugal)",
+    "Call for Proposals: Advanced Computing Projects A0 and A1 (Portugal)"
    ]
   },
   {
@@ -40,12 +40,12 @@
    "site": "Terra Viva Grants",
    "url": "https://www.terravivagrants.org/funding-news/",
    "ok": true,
-   "listings": 35,
-   "new": 0,
+   "listings": 42,
+   "new": 1,
    "error": "",
    "sample": [
-    "Monaco Ocean Protection Challenge — Ocean Protection",
-    "December 10, 2026",
+    "United Nations Convention to Combat Desertification — Land Heroes",
+    "December 21, 2026",
     "Ilka Westermeyer"
    ]
   },
@@ -65,10 +65,15 @@
   {
    "site": "Opportunity Desk",
    "url": "https://opportunitydesk.org/feed/",
-   "ok": false,
-   "listings": 0,
+   "ok": true,
+   "listings": 10,
    "new": 0,
-   "error": "could not download (HTTPSConnectionPool(host='opportunitydesk.org', port=443): Read timed out. (read timeout=30))"
+   "error": "",
+   "sample": [
+    "How NGOs Can Get a Professional Business Email Address and Send Newsletters People Reply To",
+    "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
+    "Alliance for Medical Access 2027 Call for Proposals"
+   ]
   },
   {
    "site": "Terra Viva – Eurasia / Central Asia",
@@ -78,9 +83,9 @@
    "new": 0,
    "error": "",
    "sample": [
-    "AI Hub for Sustainable Development — AI Diffusion Pathways for Agriculture Program",
+    "Ornithological Society of the Middle East — Bird Conservation 2027",
     "Ilka Westermeyer",
-    "Commonwealth Secretariat — Commonwealth Youth Awards 2027"
+    "Institut für Auslandsbeziehungen — Networking Civil Societies"
    ]
   },
   {
