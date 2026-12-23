@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-22T10:04+00:00",
+ "updated": "2026-12-23T09:53+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 4,
+   "new": 1,
    "error": "",
    "sample": [
-    "Open Call: Grant Assistance for Grass-roots Human Security Projects",
-    "Open Call: Advanced Computing Projects Call A2 and A3 Fast Track (Portugal)",
-    "Call for Proposals: Advanced Computing Projects A0 and A1 (Portugal)"
+    "Strengthening Comprehensive Sexuality Education in Panama",
+    "CFAs: Sexual and Reproductive Health with a Maternal Health Focus in Latin America and the Caribbean (Panama)",
+    "Call for Expressions of Interest for UNFPA Panama Implementing Partners"
    ]
   },
   {
@@ -41,7 +41,7 @@
    "url": "https://www.terravivagrants.org/funding-news/",
    "ok": true,
    "listings": 42,
-   "new": 1,
+   "new": 0,
    "error": "",
    "sample": [
     "United Nations Convention to Combat Desertification — Land Heroes",
@@ -65,15 +65,10 @@
   {
    "site": "Opportunity Desk",
    "url": "https://opportunitydesk.org/feed/",
-   "ok": true,
-   "listings": 10,
+   "ok": false,
+   "listings": 0,
    "new": 0,
-   "error": "",
-   "sample": [
-    "How NGOs Can Get a Professional Business Email Address and Send Newsletters People Reply To",
-    "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
-    "Alliance for Medical Access 2027 Call for Proposals"
-   ]
+   "error": "could not download (HTTPSConnectionPool(host='opportunitydesk.org', port=443): Read timed out. (read timeout=30))"
   },
   {
    "site": "Terra Viva – Eurasia / Central Asia",
@@ -211,13 +206,13 @@
    "site": "EU Funding & Tenders",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
    "ok": true,
-   "listings": 19,
+   "listings": 20,
    "new": 0,
    "error": "",
    "sample": [
     "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027 (EuropeAid/187607/DD/ACT/UZ)",
-    "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE (b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN)",
-    "Capacity Building in Higher Education: Central Asia (ERASMUS-EDU-2027-CBHE-REGION-6)"
+    "Support to the production of ecosystem accounts (3f7a88fb-79d6-4146-bdeb-c0a9472dbc9d-CN)",
+    "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE (b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN)"
    ]
   },
   {
