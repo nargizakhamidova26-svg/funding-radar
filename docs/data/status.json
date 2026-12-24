@@ -1,18 +1,13 @@
 {
- "updated": "2026-12-23T09:53+00:00",
+ "updated": "2026-12-24T10:02+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
-   "ok": true,
-   "listings": 25,
-   "new": 1,
-   "error": "",
-   "sample": [
-    "Strengthening Comprehensive Sexuality Education in Panama",
-    "CFAs: Sexual and Reproductive Health with a Maternal Health Focus in Latin America and the Caribbean (Panama)",
-    "Call for Expressions of Interest for UNFPA Panama Implementing Partners"
-   ]
+   "ok": false,
+   "listings": 0,
+   "new": 0,
+   "error": "could not download (Exceeded 30 redirects.)"
   },
   {
    "site": "Proposals for NGOs",
@@ -65,10 +60,15 @@
   {
    "site": "Opportunity Desk",
    "url": "https://opportunitydesk.org/feed/",
-   "ok": false,
-   "listings": 0,
+   "ok": true,
+   "listings": 10,
    "new": 0,
-   "error": "could not download (HTTPSConnectionPool(host='opportunitydesk.org', port=443): Read timed out. (read timeout=30))"
+   "error": "",
+   "sample": [
+    "World Learning Youth Ambassadors U.S.A Program 2027 (Fully-funded)",
+    "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
+    "Broadbent Institute Emerging Leaders Program 2027"
+   ]
   },
   {
    "site": "Terra Viva – Eurasia / Central Asia",
@@ -205,15 +205,10 @@
   {
    "site": "EU Funding & Tenders",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
-   "ok": true,
-   "listings": 20,
+   "ok": false,
+   "listings": 0,
    "new": 0,
-   "error": "",
-   "sample": [
-    "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027 (EuropeAid/187607/DD/ACT/UZ)",
-    "Support to the production of ecosystem accounts (3f7a88fb-79d6-4146-bdeb-c0a9472dbc9d-CN)",
-    "LEGAL SUPPORT TO CHAPTER 27 NEGOTIATIONS-CLIMATE (b0db1dc1-84c3-4d90-b5a9-d3bdd21ec195-CN)"
-   ]
+   "error": "504 Server Error: Gateway Timeout for url: https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=Uzbekistan&pageSize=100&pageNumber=1"
   },
   {
    "site": "ICMPD Calls for Proposals",
