@@ -1,13 +1,18 @@
 {
- "updated": "2026-12-24T10:02+00:00",
+ "updated": "2026-12-25T10:09+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
-   "ok": false,
-   "listings": 0,
-   "new": 0,
-   "error": "could not download (Exceeded 30 redirects.)"
+   "ok": true,
+   "listings": 25,
+   "new": 1,
+   "error": "",
+   "sample": [
+    "High-Value Grants: Funding Opportunities Above USD 1 Million",
+    "Strengthening Comprehensive Sexuality Education in Panama",
+    "CFAs: Sexual and Reproductive Health with a Maternal Health Focus in Latin America and the Caribbean (Panama)"
+   ]
   },
   {
    "site": "Proposals for NGOs",
@@ -62,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
    "sample": [
-    "World Learning Youth Ambassadors U.S.A Program 2027 (Fully-funded)",
-    "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
-    "Broadbent Institute Emerging Leaders Program 2027"
+    "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
+    "Elevate Africa Fellowship 2027 for African Professionals",
+    "Columbia University Human Rights Essay Contest 2027"
    ]
   },
   {
@@ -208,7 +213,7 @@
    "ok": false,
    "listings": 0,
    "new": 0,
-   "error": "504 Server Error: Gateway Timeout for url: https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=Uzbekistan&pageSize=100&pageNumber=1"
+   "error": "HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=45)"
   },
   {
    "site": "ICMPD Calls for Proposals",
