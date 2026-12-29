@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28T11:10+00:00",
+ "updated": "2026-12-29T10:47+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 1,
+   "new": 10,
    "error": "",
    "sample": [
-    "Applications Open for Community Development Fund Support (Zambia)",
-    "Apply Now: Virtual Media Workshop on Methane Reporting",
-    "Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda"
+    "How NGOs in Uganda Can Build Financial Resilience Amid Declining Donor Support in 2027",
+    "Small Grants for Women and Girls in the USA: Foundations, Corporate Donors and Gender Equality Funding Opportunities",
+    "Humanitarian Grants for NGOs in Uganda: Funding Strategies for Refugee Assistance, Healthcare and Emergency Response in "
    ]
   },
   {
@@ -67,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 0,
+   "new": 1,
    "error": "",
    "sample": [
-    "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
-    "Elevate Africa Fellowship 2027 for African Professionals",
-    "Columbia University Human Rights Essay Contest 2027"
+    "Organisation for Economic Co-operation and Development (OECD) Internships 2027",
+    "Eisenhower Global Scholars Program 2027-2028",
+    "Commonwealth Young Leaders Fellowship 2027"
    ]
   },
   {
