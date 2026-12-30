@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29T10:47+00:00",
+ "updated": "2026-12-30T10:36+00:00",
  "sites": [
   {
    "site": "fundsforNGOs",
    "url": "https://www2.fundsforngos.org/feed/",
    "ok": true,
    "listings": 25,
-   "new": 10,
+   "new": 16,
    "error": "",
    "sample": [
-    "How NGOs in Uganda Can Build Financial Resilience Amid Declining Donor Support in 2027",
-    "Small Grants for Women and Girls in the USA: Foundations, Corporate Donors and Gender Equality Funding Opportunities",
-    "Humanitarian Grants for NGOs in Uganda: Funding Strategies for Refugee Assistance, Healthcare and Emergency Response in "
+    "A Step-by-Step Grant Readiness Checklist for NGOs Seeking Mobile Clinics and Outreach Vehicles in South Asia",
+    "How to Turn Your NGO’s Unfunded Project Ideas into Funding Opportunities",
+    "45. How NGOs Can Access Funding for Community-Based Peacebuilding and Conflict Resolution"
    ]
   },
   {
@@ -40,12 +40,12 @@
    "site": "Terra Viva Grants",
    "url": "https://www.terravivagrants.org/funding-news/",
    "ok": true,
-   "listings": 42,
-   "new": 0,
+   "listings": 36,
+   "new": 2,
    "error": "",
    "sample": [
-    "United Nations Convention to Combat Desertification — Land Heroes",
-    "December 21, 2026",
+    "Fiat Panis Foundation — Prize for Improvement of World Nutrition",
+    "December 30, 2026",
     "Ilka Westermeyer"
    ]
   },
@@ -67,12 +67,12 @@
    "url": "https://opportunitydesk.org/feed/",
    "ok": true,
    "listings": 10,
-   "new": 1,
+   "new": 0,
    "error": "",
    "sample": [
-    "Organisation for Economic Co-operation and Development (OECD) Internships 2027",
-    "Eisenhower Global Scholars Program 2027-2028",
-    "Commonwealth Young Leaders Fellowship 2027"
+    "Nike Inc N7 Fund 2027 for Indigenous Youth (up to $25,000)",
+    "EUI School of Transnational Governance Policy Leader Fellowship 2027 (Fully-funded)",
+    "iDICE Startup Bridge Founders Lab 2027"
    ]
   },
   {
@@ -211,7 +211,7 @@
    "site": "EU Funding & Tenders",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
    "ok": true,
-   "listings": 20,
+   "listings": 21,
    "new": 0,
    "error": "",
    "sample": [
